@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        div{
+            width: 100px;
+            height: 100px;
+            background-color: brown; /*for a basic red table */
+            transition: width 2s, height 4s, background-color 3s; /*el object ykbar wa7da wa7da*/
+            animation-name: MyAnimation;
+            animation-duration: 4s;
+        }
+        @keyframes MyAnimation {
+            from{background-color: brown;}
+            to{background-color: rgb(184, 32, 249);} /*animation is attractive move*/
+            0% {background-color: brown;}
+            25% {background-color: rgb(220, 158, 158);}
+            59% {background-color: rgb(221, 197, 197);}
+            75% {background-color: rgb(125, 121, 121);}
+            100%{background-color: rgb(232, 224, 224);} /*another way to change colors like gradiant*/ /*assighnment the color go back to first color make it stop at the last color*/
+
+        }
+        div:hover{
+            width: 300px;
+            height: 300px;
+            background-color: rgb(156, 156, 28);
+          
+        }
+    </style>
+</head>
+<body>
+    <div>
+    </div>
+</body>
+</html>

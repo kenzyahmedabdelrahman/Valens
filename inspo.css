@@ -1,0 +1,212 @@
+/* NAVBAR  */
+.navbar-brand img {
+    height: 90px; 
+    padding-right: 90px;
+    padding-left: 0px;
+    padding-bottom: 10px;
+    display:inline-block !important;
+    top:0px;
+    width: 197px;
+    position: absolute;
+    z-index: 1000;
+}
+
+.navbar-brand{
+    display: inline;
+    margin-right: 143px !important;
+}
+
+
+.navbar {
+    background-color:#280B0F  !important; 
+    padding: 15px 30px !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+    font-family: Cormorant Garamond Bold !important;
+    display: flex !important;
+    align-items: center !important; 
+}
+
+
+.nav-link {   /*about*/
+    color: #C6B39A !important;
+    margin: 0 12px !important;
+    transition: color 0.3s ease !important;
+    font-size: 23px !important; 
+}
+.nav-link1 {   /*login/signup*/
+    color: #C6B39A !important;
+    margin: 0 12px !important;
+    transition: color 0.3s ease !important;
+    font-size: 20px !important; 
+    text-decoration:none !important;
+}
+.nav-link1.nav-link1:hover {   /*login/signup*/
+    color: #7B694E !important;
+    transition: color 0.3s ease !important; /*more smooth when mouse click on it*/
+    text-decoration:underline !important;
+}
+.seperator{
+    color:#C6B39A !important;
+    font-size: 20px !important;
+}
+.nav-link:hover {
+    color: #7B694E !important;
+    text-decoration: underline !important;
+}
+
+
+.navbar form.d-flex {   /*search*/
+    display: flex !important; /*flexible container for input & search bar to be in the same row*/
+    flex-direction: row !important; /*all elements arranged horizontal not vertical*/
+    align-items: center !important;
+    margin-right: auto !important;
+    width: 400px !important;
+}
+
+.d-flex{ /*search*/
+    color: #C6B39A !important;
+}
+
+.btn-custom{ /*search button*/
+    background-color: #C6B39A !important;
+    font-size: 19px;
+}
+.btn-custom:hover{
+    background-color: #7B694E !important;
+}
+
+body {
+  padding-top: 70px; /* Adjust this value based on your navbar height */
+  margin: 0;
+
+  background: #C6B39A; /* matches your screenshot vibe */
+
+  font-family: sans-serif;
+
+}
+
+.gallery {
+
+  column-count: 2;          /* number of columns */
+
+  column-gap: 6px;
+
+  padding: 20px;
+
+}
+
+.gallery-item img {
+  width: 100%; /* Fill the container */
+  height: 600px;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;  /* This crops the image to fill the 400px without stretching */
+  transition: transform 0.3s ease;
+}
+
+.gallery-item {
+  position: relative; /* This keeps the title locked inside the box */
+  display: block; /* Essential for column-count layouts */
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 15px;
+  break-inside: avoid;
+}
+
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.title {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  background: #C6B39A; 
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 20px;
+  color: #280B0F;
+  margin: 0;
+}
+
+.gallery-item:hover{
+opacity: 0.7;
+}
+/*footer*/
+.main-footer {
+    background-color:#280B0F; 
+    color: #C6B39A;  
+    padding: 20px 0 20px 0;
+    font-family:  Cormorant Garamond Bold; 
+    border-top: 1px solid #dcd3bc;
+}
+.footer-section.about{ /*valens and desc*/
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    font-size: 17px;
+}
+.footer-img{
+    width: 150px;
+    height: 150px;
+    display: block;
+    
+}
+
+.footer-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /*to make content arranged from each other not overlapped */
+    padding: 0 30px;
+}
+
+.footer-section {
+    margin-bottom: 10px;
+    min-width: 200px;
+}
+
+/* titles of content*/
+.footer-section h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* links*/
+
+.footer-section ul li a{
+    margin-bottom: 10px;
+    color: #C6B39A;
+}
+
+.footer-section ul li a, 
+.social-icons a {
+    color: #C6B39A;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 20px;
+}
+
+.footer-section ul li a:hover, 
+.social-icons a:hover {
+    color:#7B694E ; 
+    text-decoration: underline;
+}
+
+.social-icons a {
+    margin-right: 15px;
+    font-weight: bold;
+}
+/* copyright*/
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #dcd3bc;
+    font-size: 18px;
+    color: #888;
+}
